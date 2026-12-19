@@ -210,5 +210,9 @@ def test_replay_and_compare(browser, url, width, height):
             expect(repo).to_have_url(SOURCE)
             target = repo.locator(f'article a[href="{PAGES}"]').first
             expect(target).to_be_visible()
-            assert repo.goto(target.get_attribute("href")).ok
-            check_readings(repo, trials[0], "none", 3750)
+            target.click()
+            # The rendered README or browser may open the link in a new tab.
+            demo = context.pages[-1]
+            expect(demo).to_have_url(PAGES)
+            expect(demo.locator("#mae")).to_have_text("24.77°")
+            check_readings(demo, trials[0], "none", 3750)

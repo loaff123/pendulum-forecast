@@ -27,3 +27,9 @@ The tests cover the first replay frame at 20.00 s, motion and pause, seeking acr
 An early inspection found an invalid negative SVG width when a previously closed plot opened before layout. The renderer now defers drawing at zero size and observes the expanded panel. The first mobile layout put most of the chart below the fold. The revised layout fits the plot and controls in 844 px. The full suite passed after both fixes. The test browser blocked direct `file://` navigation, so screenshots and checks used HTTP.
 
 For deployment verification use the public URL mode in [the release guide](DEPLOY.md). The local test alone cannot establish public availability.
+
+## Public release
+
+The first [Actions run](https://github.com/loaff123/pendulum-forecast/actions/runs/50469734910) built the artifact but deployment returned HTTP 404 while Pages was disabled. The GitHub integration returned 403 for enabling Pages directly. Publishing only the reviewed static output to the dedicated gh-pages branch enabled branch-based deployment. The [Pages run](https://github.com/loaff123/pendulum-forecast/actions/runs/50469819029) succeeded at commit [e38959c](https://github.com/loaff123/pendulum-forecast/commit/e38959c04352a966e9226b105213bf2cca1c03c9). The main workflow now verifies the build and numerical cache separately.
+
+GitHub reported the site public and built. Fresh signed-out Chromium contexts opened [the project URL](https://loaff123.github.io/pendulum-forecast/) at 1440×900 and at 390×844 with mobile and touch emulation. All three public test cases passed, including the demo-to-source and README-to-demo links. The screenshots above were captured again from the live site. Browser coverage is limited to Chromium, with no physical handset test. The final static build matched all 14 files in the deployed commit byte for byte.

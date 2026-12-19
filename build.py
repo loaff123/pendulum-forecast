@@ -21,11 +21,12 @@ def build():
     files = ["index.html", "style.css", "mark.svg", "app.js", "plots.js",
              "fonts/dm-sans.woff2", "fonts/newsreader.woff2", "fonts/newsreader-italic.woff2",
              "fonts/dm-sans-OFL.txt", "fonts/newsreader-OFL.txt"]
-    targets = {*files, "trajectories.js", "DATA-LICENSE.txt", "NOTICE.txt"}
+    targets = {*files, ".nojekyll", "trajectories.js", "DATA-LICENSE.txt", "NOTICE.txt"}
     if OUT.is_symlink() or any(p.is_symlink() or (p.is_file() and str(p.relative_to(OUT)) not in targets)
                                for p in OUT.rglob("*")):
         raise ValueError("Unexpected dist contents. Use a clean output directory.")
     (OUT / "fonts").mkdir(parents=True, exist_ok=True)
+    (OUT / ".nojekyll").write_bytes(b"")
     for name in files:
         shutil.copyfile(WEB / name, OUT / name)
     shutil.copyfile(ROOT / "data/LICENSE", OUT / "DATA-LICENSE.txt")
