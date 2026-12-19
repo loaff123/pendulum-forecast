@@ -1,0 +1,20 @@
+Pendulum prediction
+
+The pendulum_length.json and cleaned_data/len1_cond2_1.csv through
+len1_cond2_3.csv files in data/ are unchanged copies from the Damped
+Pendulum Dataset at
+https://github.com/EnzeXu/Damped_Pendulum_Dataset/tree/cbf82673641ecd65e902ad5c38a048387649a2a0
+
+Enze Xu, Toon Tran, Hongjue Zhao, Yuchen Wang, Mengdi Huai and Huajie Shao.
+Identifying Invariant Physical Dynamics Across Multiple Environments.
+Transactions on Machine Learning Research (2026).
+https://openreview.net/forum?id=xvQYvYEGhj
+
+The dataset is distributed under Apache License 2.0 (data/LICENSE in
+source, DATA-LICENSE.txt on the site). The display cache converts measured
+angles to degrees, rounds them and includes new simulations, fitted
+coefficients and timestamps. This project adds validation, diagnostics,
+comparisons, tests and a bilingual interactive visualization.
+
+DM Sans and Newsreader are distributed under the SIL Open Font License
+1.1. The original licenses accompany the fonts in the fonts directory.

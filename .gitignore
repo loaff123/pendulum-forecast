@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+dist/
+*.zip
+.DS_Store
+.env*
+results/trajectories.csv

@@ -1,0 +1,150 @@
+{
+  "nominal_k_per_s2": 41.521186440677965,
+  "effective_length_m_assuming_local_g": 0.24647710244905066,
+  "parameters": {
+    "k": 39.756228479785676,
+    "b": 0.034666767872734025,
+    "c": 0.012752016590732109
+  },
+  "tighter_parameters": {
+    "k": 39.756228473572364,
+    "b": 0.034666768289940614,
+    "c": 0.012752017063200364
+  },
+  "solver": "DOP853",
+  "rtol_atol": [
+    1e-11,
+    1e-13
+  ],
+  "tighter_rtol_atol": [
+    1e-13,
+    1e-15
+  ],
+  "input_audits": [
+    {
+      "rows": 6000,
+      "missing_rows": 0,
+      "duplicate_times": 0,
+      "sample_rate_hz": 100,
+      "first_time_s": 0.0,
+      "last_time_s": 59.99,
+      "peak_count": 118,
+      "angle_offset_rad": 0.0015000000000000013,
+      "angle_offset_deg": 0.08594366926962356,
+      "angle_offset_flag": false,
+      "velocity_correlation": 0.9994383166864494,
+      "velocity_rmse_rad_s": 0.05344892667385935,
+      "velocity_bias_rad_s": 1.9506502167315308e-05
+    },
+    {
+      "rows": 6000,
+      "missing_rows": 0,
+      "duplicate_times": 0,
+      "sample_rate_hz": 100,
+      "first_time_s": 0.0,
+      "last_time_s": 59.99,
+      "peak_count": 117,
+      "angle_offset_rad": -0.0014999999999999944,
+      "angle_offset_deg": -0.08594366926962316,
+      "angle_offset_flag": false,
+      "velocity_correlation": 0.99964781915879,
+      "velocity_rmse_rad_s": 0.05265755665388873,
+      "velocity_bias_rad_s": -4.668222740868184e-06
+    },
+    {
+      "rows": 6000,
+      "missing_rows": 0,
+      "duplicate_times": 0,
+      "sample_rate_hz": 100,
+      "first_time_s": 0.0,
+      "last_time_s": 59.99,
+      "peak_count": 118,
+      "angle_offset_rad": 0.0020000000000000018,
+      "angle_offset_deg": 0.11459155902616475,
+      "angle_offset_flag": false,
+      "velocity_correlation": 0.9994209561342322,
+      "velocity_rmse_rad_s": 0.05336429439215175,
+      "velocity_bias_rad_s": -2.567522507484915e-05
+    }
+  ],
+  "physics_by_trial": [
+    {
+      "none": {
+        "final_energy_fraction": 1.0000000000313376,
+        "max_relative_energy_drift": 5.390488055923015e-11,
+        "max_step_energy_change_over_initial": 4.464018044103568e-11,
+        "max_abs_angle_change_deg_tighter": 6.63360179498408e-09,
+        "max_abs_angle_change_deg_tighter_refit": 9.728255105419918e-07,
+        "forecast_mae_deg_tighter_refit": 24.765795304748234
+      },
+      "linear": {
+        "final_energy_fraction": 0.12575441607961943,
+        "max_relative_energy_drift": 0.8742455839203805,
+        "max_step_energy_change_over_initial": -3.6381667456453215e-08,
+        "max_abs_angle_change_deg_tighter": 1.4826926932152438e-09,
+        "max_abs_angle_change_deg_tighter_refit": 1.4527411076272073e-07,
+        "forecast_mae_deg_tighter_refit": 3.2873619698189
+      },
+      "quadratic": {
+        "final_energy_fraction": 0.21849791646310224,
+        "max_relative_energy_drift": 0.7815020835368978,
+        "max_step_energy_change_over_initial": -8.142290730539514e-10,
+        "max_abs_angle_change_deg_tighter": 2.930378965165668e-07,
+        "max_abs_angle_change_deg_tighter_refit": 4.544736281415093e-07,
+        "forecast_mae_deg_tighter_refit": 5.258819537118344
+      }
+    },
+    {
+      "none": {
+        "final_energy_fraction": 1.0000000000236289,
+        "max_relative_energy_drift": 3.7345682102341016e-11,
+        "max_step_energy_change_over_initial": 3.3569258484078546e-11,
+        "max_abs_angle_change_deg_tighter": 1.1395663835214555e-08,
+        "max_abs_angle_change_deg_tighter_refit": 1.412047130618171e-06,
+        "forecast_mae_deg_tighter_refit": 33.33159046916869
+      },
+      "linear": {
+        "final_energy_fraction": 0.12670244191764385,
+        "max_relative_energy_drift": 0.8732975580823561,
+        "max_step_energy_change_over_initial": -3.020586292201699e-08,
+        "max_abs_angle_change_deg_tighter": 2.1149209673805506e-09,
+        "max_abs_angle_change_deg_tighter_refit": 4.3410646756527814e-07,
+        "forecast_mae_deg_tighter_refit": 15.71821272975569
+      },
+      "quadratic": {
+        "final_energy_fraction": 0.1497377053970514,
+        "max_relative_energy_drift": 0.8502622946029486,
+        "max_step_energy_change_over_initial": -5.938786129533469e-10,
+        "max_abs_angle_change_deg_tighter": 3.470442374139237e-07,
+        "max_abs_angle_change_deg_tighter_refit": 1.5173087562574824e-06,
+        "forecast_mae_deg_tighter_refit": 9.971558231102081
+      }
+    },
+    {
+      "none": {
+        "final_energy_fraction": 1.0000000000408271,
+        "max_relative_energy_drift": 5.798272972867835e-11,
+        "max_step_energy_change_over_initial": 3.9790171157960685e-11,
+        "max_abs_angle_change_deg_tighter": 9.265203274014375e-09,
+        "max_abs_angle_change_deg_tighter_refit": 1.0741530850367794e-06,
+        "forecast_mae_deg_tighter_refit": 26.114084096245314
+      },
+      "linear": {
+        "final_energy_fraction": 0.1263182180633206,
+        "max_relative_energy_drift": 0.8736817819366793,
+        "max_step_energy_change_over_initial": -4.558000860077627e-08,
+        "max_abs_angle_change_deg_tighter": 1.6419438612547925e-09,
+        "max_abs_angle_change_deg_tighter_refit": 1.631844630071968e-07,
+        "forecast_mae_deg_tighter_refit": 9.391241856344568
+      },
+      "quadratic": {
+        "final_energy_fraction": 0.19634200326516782,
+        "max_relative_energy_drift": 0.8036579967348322,
+        "max_step_energy_change_over_initial": -7.500446652652926e-10,
+        "max_abs_angle_change_deg_tighter": 2.2592239120716292e-07,
+        "max_abs_angle_change_deg_tighter_refit": 7.318735439575011e-07,
+        "forecast_mae_deg_tighter_refit": 10.17790296498865
+      }
+    }
+  ]
+}
